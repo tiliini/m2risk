@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "m2risk"
+version = "0.1.0"
+description = "An Analytical Framework for Monitoring Monthly Time‑Series Data and Identifying Atypical Changes"
+authors = ["Tomás Zaba"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.14"
+
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
